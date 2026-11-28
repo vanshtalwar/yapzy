@@ -44,7 +44,7 @@ services:
     restart: unless-stopped
 
   redis:
-    image: redis:8.10.3-alpine
+    image: redis:8.12.0-alpine
     # AOF off in dev: faster, and nothing in Redis must survive a reset.
     command: ['redis-server', '--appendonly', 'no', '--save', '']
     ports:
